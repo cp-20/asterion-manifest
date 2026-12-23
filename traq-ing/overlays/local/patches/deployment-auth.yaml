@@ -1,15 +1,13 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: traq-ing-server
+  name: traq-ing
   namespace: traq-ing
-  labels:
-    app: traq-ing-server
 spec:
-  tempalte:
+  template:
     spec:
       containers:
-        - name: traq-ing-server
+        - name: traq-ing
           env:
             - name: TRAQ_AUTH_CLIENT_ID
               valueFrom:
