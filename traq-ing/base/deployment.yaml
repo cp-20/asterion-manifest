@@ -23,7 +23,7 @@ spec:
     spec:
       containers:
         - name: traq-ing
-          image: ghcr.io/cp-20/traq-ing:2.0.0
+          image: ghcr.io/cp-20/traq-ing:2.1.0
           ports:
             - containerPort: 8080
           readinessProbe:
