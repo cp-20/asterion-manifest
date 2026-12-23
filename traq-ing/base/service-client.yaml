@@ -2,10 +2,13 @@ apiVersion: v1
 kind: Service
 metadata:
   name: traq-ing-client
+  annotations:
+    # 移行が終わって2.0が画面を返せるようになるまで、1.xに向けておく。
+    argocd.argoproj.io/sync-wave: '1'
 spec:
   ports:
     - protocol: TCP
       port: 80
-      targetPort: 80
+      targetPort: 8080
   selector:
-    app: traq-ing-client
+    app: traq-ing

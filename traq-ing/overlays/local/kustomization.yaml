@@ -4,4 +4,4 @@ resources:
   - certificate.yaml
 
 patches:
-  - path: patches/server-deployment-auth.yaml
+  - path: patches/deployment-auth.yaml
