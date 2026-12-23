@@ -3,9 +3,6 @@ kind: Kustomization
 
 resources:
   - deployment.yaml
-  - server-deployment.yaml
-  - server-service.yaml
-  - client-deployment.yaml
   - service-client.yaml
 
 generators:
